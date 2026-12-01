@@ -1,0 +1,23 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Node / pnpm
+node_modules/
+dist/
+.pnpm-store/
+*.local
+.eslintcache
+
+# Java / Maven
+target/
+*.class
+*.log
+logs/
+*.jar.original
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,18 @@
+{
+  "name": "java-app",
+  "projectType": "application",
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": { "cwd": "apps/java-app", "command": "./mvnw -q package" }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": { "cwd": "apps/java-app", "command": "./mvnw test" }
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": { "cwd": "apps/java-app", "command": "./mvnw -pl agileboot-admin -am spring-boot:run" }
+    }
+  }
+}

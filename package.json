@@ -1,0 +1,10 @@
+{
+  "name": "agileboot",
+  "private": true,
+  "scripts": {
+    "graph": "nx graph"
+  },
+  "devDependencies": {
+    "nx": "^20.0.0"
+  }
+}
