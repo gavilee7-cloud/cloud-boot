@@ -10,7 +10,7 @@ Nx monorepo，包含两个互相独立的 app（两者之间无代码级依赖�
 - `apps/java-app/` —— Java 8 / Spring Boot 2.7 / Maven 多模块后端（AgileBoot 脚手架）：`agileboot-admin`（web 入口）、`agileboot-api`（外部 API 入口，Undertow）、`agileboot-domain`（业务逻辑）、`agileboot-infrastructure`（框架核心）、`agileboot-common`（工具/枚举/异常）。
 - 根 `package.json` 只装 Nx 本身。各 app 保留原生构建工具（vite/pnpm、Maven）；`apps/*/project.json` 通过 `nx:run-commands` + `cwd` 包装原生命令。
 
-本工作区**不是 git 仓库**。环境：Windows，shell 为 git-bash。
+本工作区是 git 仓库（默认分支 `main`），远程为私有 GitHub 仓库 `https://github.com/gavilee7-cloud/cloud-boot.git`。提交信息遵循 Conventional Commits（`apps/web-app` 内有 commitlint 校验）。环境：Windows，shell 为 git-bash。
 
 ## 常用命令
 
